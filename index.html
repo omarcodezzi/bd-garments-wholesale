@@ -118,7 +118,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 <div>
 <p class="pill">নিজস্ব কারখানায় তৈরি · পাইকারি অর্ডার</p>
 <h1><span>সেমি ব্যাগি প্যান্ট</span> পাইকারি কালেকশন</h1>
-<p class="lead">সাইজ: ২৯, ৩০, ৩১, ৩২, ৩৩, ৩৪, ৩৫, ৩৬ — ১২টি আকর্ষণীয় কালারে দোকানের জন্য সরাসরি কারখানা থেকে ৮ পিস বান্ডিল অর্ডার করুন।</p>
+<p class="lead">সাইজ: ২৯, ৩০, ৩১, ৩২, ৩৩, ৩৪, ৩৫, ৩৬ — ১৮টি আকর্ষণীয় কালারে দোকানের জন্য সরাসরি কারখানা থেকে ৮ পিস বান্ডিল অর্ডার করুন।</p>
 <div class="hero-rates">
 <div class="rate-box"><b>পাইকারি মূল্য:</b> ৪২০/- পিস · ৮ পিস বান্ডিল (৳ ৩,৩৬০)</div>
 </div>
@@ -222,6 +222,12 @@ const CLASSIC_PTS = ['ইলাস্টিক কোমর ও ড্র-স্
 const SMART_PTS = ['SMART ও 3D পকেট ডিজাইন', 'ইলাস্টিক কোমর ও ড্র-স্ট্রিং', 'সেমি ব্যাগি ডেনিম ফিট'];
 
 const DEFAULTS = [
+  ['sb13', 'সেমি ব্যাগি প্যান্ট — লাইট স্কাই ব্লু', 'নিউ কালেকশন', CLASSIC_PTS],
+  ['sb14', 'সেমি ব্যাগি প্যান্ট — ডিপ ব্লু ওয়াশ', 'নিউ কালেকশন', CLASSIC_PTS],
+  ['sb15', 'সেমি ব্যাগি প্যান্ট — ভিন্টেজ ওয়াশ ব্লু', 'নিউ কালেকশন', CLASSIC_PTS],
+  ['sb16', 'সেমি ব্যাগি প্যান্ট — ওশান ব্লু', 'নিউ কালেকশন', CLASSIC_PTS],
+  ['sb17', 'সেমি ব্যাগি প্যান্ট — ডার্ক ইন্ডিগো', 'নিউ কালেকশন', CLASSIC_PTS],
+  ['sb18', 'সেমি ব্যাগি প্যান্ট — চারকোল ওয়াশ', 'নিউ কালেকশন', CLASSIC_PTS],
   ['sb01', 'সেমি ব্যাগি প্যান্ট — মিডিয়াম ব্লু', 'ক্লাসিক ডেনিম', CLASSIC_PTS],
   ['sb02', 'সেমি ব্যাগি প্যান্ট — আইস ব্লু', 'ক্লাসিক ডেনিম', CLASSIC_PTS],
   ['sb03', 'সেমি ব্যাগি প্যান্ট — ওশান ব্লু', 'ক্লাসিক ডেনিম', CLASSIC_PTS],
@@ -253,7 +259,7 @@ const byId = () => Object.fromEntries(S.products.map((p) => [p.id, p]));
 function visibleProducts() { return S.cat === 'সব' ? S.products : S.products.filter((p) => p.tag === S.cat); }
 
 function renderFilters() {
-  const tags = ['সব', 'ক্লাসিক ডেনিম', 'স্মার্ট 3D'];
+  const tags = ['সব', 'নিউ কালেকশন', 'ক্লাসিক ডেনিম', 'স্মার্ট 3D'];
   $('catFilters').innerHTML = tags.map((t) => {
     const count = t === 'সব' ? S.products.length : S.products.filter((p) => p.tag === t).length;
     return '<button type="button" class="fchip' + (S.cat === t ? ' on' : '') + '" data-cat="' + esc(t) + '">' + esc(t) + ' (' + toBn(count) + ')</button>';

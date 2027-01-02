@@ -7,7 +7,7 @@
 <meta name="description" content="BD Garments — সেমি ব্যাগি প্যান্ট পাইকারি (সাইজ ২৯-৩৬)। পাইকারি মূল্য ৪২০/- প্রতি পিস, ৮ পিস বান্ডিল (৳ ৩,৩৬০)। WhatsApp: 01724-880025">
 <meta property="og:title" content="BD Garments — সেমি ব্যাগি প্যান্ট | পাইকারি অর্ডার">
 <meta property="og:description" content="সেমি ব্যাগি প্যান্ট (সাইজ ২৯-৩৬) — পাইকারি মূল্য ৪২০/- প্রতি পিস, ৮ পিস বান্ডিল (৳ ৩,৩৬০)। সরাসরি কারখানা থেকে।">
-<meta property="og:image" content="https://wholesale.bdgarmentsdhaka.com/img/semi-baggy-01.jpg">
+<meta property="og:image" content="https://wholesale.bdgarmentsdhaka.com/img/semi-baggy-02.jpg">
 <link rel="icon" href="img/logo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -55,8 +55,8 @@ h2{margin:0 0 6px;font-size:30px;color:var(--navy)}
 .grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fill,minmax(265px,1fr))}
 .card{background:#fff;border-radius:14px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;transition:box-shadow .15s ease}
 .card:hover{box-shadow:0 8px 24px rgba(15,42,74,.08)}
-.card .ph{position:relative;aspect-ratio:3/4;background:var(--line);cursor:pointer;overflow:hidden}
-.card .ph img{width:100%;height:100%;object-fit:cover;object-position:center 35%;transition:transform .25s ease}
+.card .ph{position:relative;aspect-ratio:1/1;background:#F8FAFC;cursor:pointer;overflow:hidden}
+.card .ph img{width:100%;height:100%;object-fit:contain;transition:transform .25s ease}
 .card .ph:hover img{transform:scale(1.03)}
 .tag{position:absolute;top:12px;left:12px;background:var(--amber);color:var(--navy);font-weight:700;font-size:13px;padding:3px 10px;border-radius:999px}
 .zoom-hint{position:absolute;bottom:10px;right:10px;background:rgba(15,42,74,.75);color:#fff;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px}
@@ -118,7 +118,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 <div>
 <p class="pill">নিজস্ব কারখানায় তৈরি · পাইকারি অর্ডার</p>
 <h1><span>সেমি ব্যাগি প্যান্ট</span> পাইকারি কালেকশন</h1>
-<p class="lead">সাইজ: ২৯, ৩০, ৩১, ৩২, ৩৩, ৩৪, ৩৫, ৩৬ — ১৮টি আকর্ষণীয় কালারে দোকানের জন্য সরাসরি কারখানা থেকে ৮ পিস বান্ডিল অর্ডার করুন।</p>
+<p class="lead">সাইজ: ২৯, ৩০, ৩১, ৩২, ৩৩, ৩৪, ৩৫, ৩৬ — ১৪টি আকর্ষণীয় ছবি ও কালারে দোকানের জন্য সরাসরি কারখানা থেকে ৮ পিস বান্ডিল অর্ডার করুন।</p>
 <div class="hero-rates">
 <div class="rate-box"><b>পাইকারি মূল্য:</b> ৪২০/- পিস · ৮ পিস বান্ডিল (৳ ৩,৩৬০)</div>
 </div>
@@ -128,9 +128,9 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 </div>
 </div>
 <div class="hero-imgs">
-<img src="img/semi-baggy-01.jpg" alt="সেমি ব্যাগি প্যান্ট — মিডিয়াম ব্লু">
-<img src="img/semi-baggy-05.jpg" alt="সেমি ব্যাগি প্যান্ট — জেট ব্ল্যাক">
-<img src="img/semi-baggy-09.jpg" alt="সেমি ব্যাগি প্যান্ট — স্মার্ট 3D">
+<img src="img/semi-baggy-10.jpg" style="object-position:center 20%" alt="সেমি ব্যাগি প্যান্ট — আইস ব্লু">
+<img src="img/semi-baggy-11.jpg" style="object-position:center 20%" alt="সেমি ব্যাগি প্যান্ট — ডিপ ব্লু">
+<img src="img/semi-baggy-12.jpg" style="object-position:center 20%" alt="সেমি ব্যাগি প্যান্ট — ব্যাক পকেট ডিজাইন">
 </div>
 </div></div>
 
@@ -219,27 +219,23 @@ const WHOLESALE_PRICE = 420;
 const SIZES_STR = '29,30,31,32,33,34,35,36';
 
 const CLASSIC_PTS = ['ইলাস্টিক কোমর ও ড্র-স্ট্রিং', 'সেমি ব্যাগি ডেনিম ফিট', 'নিজস্ব কারখানায় তৈরি'];
-const SMART_PTS = ['SMART ও 3D পকেট ডিজাইন', 'ইলাস্টিক কোমর ও ড্র-স্ট্রিং', 'সেমি ব্যাগি ডেনিম ফিট'];
+const CARGO_PTS = ['ইলাস্টিক কোমর ও ড্র-স্ট্রিং', 'কার্গো পকেট সেমি ব্যাগি ফিট', 'নিজস্ব কারখানায় তৈরি'];
 
 const DEFAULTS = [
-  ['sb13', 'সেমি ব্যাগি প্যান্ট — লাইট স্কাই ব্লু', 'নিউ কালেকশন', CLASSIC_PTS],
-  ['sb14', 'সেমি ব্যাগি প্যান্ট — ডিপ ব্লু ওয়াশ', 'নিউ কালেকশন', CLASSIC_PTS],
-  ['sb15', 'সেমি ব্যাগি প্যান্ট — ভিন্টেজ ওয়াশ ব্লু', 'নিউ কালেকশন', CLASSIC_PTS],
-  ['sb16', 'সেমি ব্যাগি প্যান্ট — ওশান ব্লু', 'নিউ কালেকশন', CLASSIC_PTS],
-  ['sb17', 'সেমি ব্যাগি প্যান্ট — ডার্ক ইন্ডিগো', 'নিউ কালেকশন', CLASSIC_PTS],
-  ['sb18', 'সেমি ব্যাগি প্যান্ট — চারকোল ওয়াশ', 'নিউ কালেকশন', CLASSIC_PTS],
-  ['sb01', 'সেমি ব্যাগি প্যান্ট — মিডিয়াম ব্লু', 'ক্লাসিক ডেনিম', CLASSIC_PTS],
-  ['sb02', 'সেমি ব্যাগি প্যান্ট — আইস ব্লু', 'ক্লাসিক ডেনিম', CLASSIC_PTS],
-  ['sb03', 'সেমি ব্যাগি প্যান্ট — ওশান ব্লু', 'ক্লাসিক ডেনিম', CLASSIC_PTS],
-  ['sb04', 'সেমি ব্যাগি প্যান্ট — ডিপ ইন্ডিগো', 'ক্লাসিক ডেনিম', CLASSIC_PTS],
-  ['sb05', 'সেমি ব্যাগি প্যান্ট — জেট ব্ল্যাক', 'ক্লাসিক ডেনিম', CLASSIC_PTS],
-  ['sb06', 'সেমি ব্যাগি প্যান্ট — চারকোল গ্রে', 'ক্লাসিক ডেনিম', CLASSIC_PTS],
-  ['sb07', 'সেমি ব্যাগি প্যান্ট — ভিন্টেজ ব্লু', 'ক্লাসিক ডেনিম', CLASSIC_PTS],
-  ['sb08', 'সেমি ব্যাগি প্যান্ট — ডার্ক নেভি', 'ক্লাসিক ডেনিম', CLASSIC_PTS],
-  ['sb09', 'সেমি ব্যাগি প্যান্ট — স্মার্ট 3D মিডিয়াম ব্লু', 'স্মার্ট 3D', SMART_PTS],
-  ['sb10', 'সেমি ব্যাগি প্যান্ট — স্মার্ট 3D চারকোল', 'স্মার্ট 3D', SMART_PTS],
-  ['sb11', 'সেমি ব্যাগি প্যান্ট — স্মার্ট 3D ডার্ক নেভি', 'স্মার্ট 3D', SMART_PTS],
-  ['sb12', 'সেমি ব্যাগি প্যান্ট — অ্যাসিড ওয়াশ ব্লু', 'ক্লাসিক ডেনিম', CLASSIC_PTS]
+  ['sb01', 'সেমি ব্যাগি প্যান্ট — জেট ব্ল্যাক', 'সেমি ব্যাগি', CLASSIC_PTS],
+  ['sb02', 'সেমি ব্যাগি প্যান্ট — লাইট স্কাই ব্লু', 'সেমি ব্যাগি', CLASSIC_PTS],
+  ['sb03', 'সেমি ব্যাগি প্যান্ট — আইস ব্লু (ফ্ল্যাট লে)', 'সেমি ব্যাগি', CLASSIC_PTS],
+  ['sb04', 'সেমি ব্যাগি প্যান্ট — স্কাই ব্লু', 'সেমি ব্যাগি', CLASSIC_PTS],
+  ['sb05', 'সেমি ব্যাগি প্যান্ট — চারকোল গ্রে', 'সেমি ব্যাগি', CLASSIC_PTS],
+  ['sb06', 'সেমি ব্যাগি প্যান্ট — ব্ল্যাক ওয়াশ', 'সেমি ব্যাগি', CLASSIC_PTS],
+  ['sb07', 'সেমি ব্যাগি প্যান্ট — মিডিয়াম ব্লু (স্টুডিও)', 'সেমি ব্যাগি', CLASSIC_PTS],
+  ['sb08', 'সেমি ব্যাগি প্যান্ট — মিডিয়াম ব্লু (ফ্ল্যাট লে)', 'সেমি ব্যাগি', CLASSIC_PTS],
+  ['sb09', 'সেমি ব্যাগি প্যান্ট — আইস ব্লু (ব্যাক)', 'সেমি ব্যাগি', CLASSIC_PTS],
+  ['sb10', 'সেমি ব্যাগি প্যান্ট — আইস ব্লু (ফ্রন্ট)', 'সেমি ব্যাগি', CLASSIC_PTS],
+  ['sb11', 'সেমি ব্যাগি প্যান্ট — ডিপ ব্লু (সাইড)', 'সেমি ব্যাগি', CLASSIC_PTS],
+  ['sb12', 'সেমি ব্যাগি প্যান্ট — ডিপ ব্লু (ব্যাক)', 'সেমি ব্যাগি', CLASSIC_PTS],
+  ['sb13', 'সেমি ব্যাগি প্যান্ট — কার্গো পকেট (নেভি ও আইস ব্লু)', 'কার্গো পকেট', CARGO_PTS],
+  ['sb14', 'সেমি ব্যাগি প্যান্ট — কার্গো পকেট (চারকোল ও ব্লু)', 'কার্গো পকেট', CARGO_PTS]
 ].map(([id, name, tag, points]) => ({
   id, name, tag, points,
   wholesale: WHOLESALE_PRICE,
@@ -259,7 +255,7 @@ const byId = () => Object.fromEntries(S.products.map((p) => [p.id, p]));
 function visibleProducts() { return S.cat === 'সব' ? S.products : S.products.filter((p) => p.tag === S.cat); }
 
 function renderFilters() {
-  const tags = ['সব', 'নিউ কালেকশন', 'ক্লাসিক ডেনিম', 'স্মার্ট 3D'];
+  const tags = ['সব', 'সেমি ব্যাগি', 'কার্গো পকেট'];
   $('catFilters').innerHTML = tags.map((t) => {
     const count = t === 'সব' ? S.products.length : S.products.filter((p) => p.tag === t).length;
     return '<button type="button" class="fchip' + (S.cat === t ? ' on' : '') + '" data-cat="' + esc(t) + '">' + esc(t) + ' (' + toBn(count) + ')</button>';
